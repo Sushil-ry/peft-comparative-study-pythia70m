@@ -1,0 +1,33 @@
+{
+  "run_id": "qlora_seed123_lr0.0003",
+  "method": "qlora",
+  "model_name": "EleutherAI/pythia-70m",
+  "dataset_name": "imdb",
+  "seed": 123,
+  "learning_rate": 0.0003,
+  "epochs_configured": 4,
+  "batch_size": 2,
+  "gradient_accumulation": 8,
+  "effective_batch_size": 16,
+  "max_length": 256,
+  "total_params": 35334144,
+  "trainable_params": 99328,
+  "trainable_pct": 0.281111,
+  "best_validation_macro_f1": 0.8575991797712754,
+  "best_validation_epoch": 3.997688888888889,
+  "train_loss": 0.5100610907352496,
+  "train_time_sec": 10761.59,
+  "peak_vram_mib": 191.03,
+  "checkpoint_size_mib": 3.7908,
+  "test_accuracy": 0.8552,
+  "test_precision": 0.8526048284625158,
+  "test_recall": 0.85888,
+  "test_positive_f1": 0.8557309102502789,
+  "test_macro_f1": 0.8551980390339238,
+  "test_balanced_accuracy": 0.8552,
+  "test_roc_auc": 0.9348482944000001,
+  "test_prediction_counts": {
+    "0": 12408,
+    "1": 12592
+  }
+}

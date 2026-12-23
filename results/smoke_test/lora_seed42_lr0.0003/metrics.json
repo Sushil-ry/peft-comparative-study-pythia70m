@@ -1,0 +1,33 @@
+{
+  "run_id": "lora_seed42_lr0.0003",
+  "method": "lora",
+  "smoke_test": true,
+  "model_name": "EleutherAI/pythia-70m",
+  "dataset_name": "imdb",
+  "seed": 42,
+  "learning_rate": 0.0003,
+  "epochs_configured": 1,
+  "batch_size": 1,
+  "gradient_accumulation": 1,
+  "effective_batch_size": 1,
+  "max_length": 128,
+  "total_params": 44771328,
+  "trainable_params": 99328,
+  "trainable_pct": 0.221856,
+  "best_validation_macro_f1": 0.3333333333333333,
+  "best_validation_epoch": 1.0,
+  "train_loss": 3.3836501836776733,
+  "train_time_sec": 17.26,
+  "peak_vram_mib": 261.81,
+  "checkpoint_size_mib": 3.7908,
+  "test_accuracy": 0.5,
+  "test_precision": 0.0,
+  "test_recall": 0.0,
+  "test_positive_f1": 0.0,
+  "test_macro_f1": 0.3333333333333333,
+  "test_balanced_accuracy": 0.5,
+  "test_roc_auc": 0.4884,
+  "test_prediction_counts": {
+    "0": 100
+  }
+}

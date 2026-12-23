@@ -1,0 +1,33 @@
+{
+  "run_id": "full_seed42_lr3e-05",
+  "method": "full",
+  "model_name": "EleutherAI/pythia-70m",
+  "dataset_name": "imdb",
+  "seed": 42,
+  "learning_rate": 3e-05,
+  "epochs_configured": 3,
+  "batch_size": 2,
+  "gradient_accumulation": 8,
+  "effective_batch_size": 16,
+  "max_length": 256,
+  "total_params": 44672000,
+  "trainable_params": 44672000,
+  "trainable_pct": 100.0,
+  "best_validation_macro_f1": 0.8951849066265543,
+  "best_validation_epoch": 2.9984,
+  "train_loss": 0.3684831836767364,
+  "train_time_sec": 7371.0,
+  "peak_vram_mib": 905.02,
+  "checkpoint_size_mib": 173.8238,
+  "test_accuracy": 0.88668,
+  "test_precision": 0.8864017907106883,
+  "test_recall": 0.88704,
+  "test_positive_f1": 0.8867207805190132,
+  "test_macro_f1": 0.8866799853137262,
+  "test_balanced_accuracy": 0.88668,
+  "test_roc_auc": 0.9568784704,
+  "test_prediction_counts": {
+    "0": 12491,
+    "1": 12509
+  }
+}

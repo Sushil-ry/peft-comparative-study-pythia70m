@@ -1,8 +1,26 @@
-.venv/
-venv/
+
+# Python
 __pycache__/
 *.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Hugging Face cache
 .cache/
 huggingface/
-results/*
-!results/.gitkeep
+
+# Training checkpoints - do not upload
+results/**/trainer_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+results/full_seed*/best_artifact/model.safetensors
