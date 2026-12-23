@@ -1,0 +1,52 @@
+
+{
+  "model_name": "EleutherAI/pythia-70m",
+  "dataset_name": "imdb",
+
+  "val_ratio": 0.1,
+  "max_length": 256,
+
+  "batch_size": 2,
+  "grad_accum": 8,
+
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+
+  "seeds": [42, 123, 456],
+
+  "methods": {
+    "full": {
+      "lr": 0.00003,
+      "epochs": 3
+    },
+
+    "lora": {
+      "lr": 0.0003,
+      "epochs": 4,
+      "lora_r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "target_modules": ["query_key_value"]
+    },
+
+    "qlora": {
+      "lr": 0.0003,
+      "epochs": 4,
+      "lora_r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "target_modules": ["query_key_value"]
+    }
+  },
+
+  "smoke_test": {
+    "max_train_samples": 256,
+    "max_val_samples": 100,
+    "max_test_samples": 100,
+
+    "batch_size": 1,
+    "grad_accum": 1,
+    "max_length": 128,
+    "epochs": 1
+  }
+}
