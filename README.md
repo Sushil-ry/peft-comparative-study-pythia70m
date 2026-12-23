@@ -1,3 +1,4 @@
+
 # Comparative Study of Full Fine-Tuning, LoRA and QLoRA on Pythia-70M
 
 A comparative experimental study of **Full Fine-Tuning, Low-Rank Adaptation (LoRA), and Quantized Low-Rank Adaptation (QLoRA)** for binary sentiment classification using the IMDb movie-review dataset.
@@ -40,9 +41,9 @@ The best checkpoint is selected using validation macro-F1. The official test set
 
 LoRA represents the weight update of a pretrained layer using two low-rank matrices:
 
-\[
+$$
 W' = W + \Delta W = W + BA
-\]
+$$
 
 where:
 
@@ -53,9 +54,9 @@ where:
 
 For a weight matrix with dimensions \(d_{\text{out}}\times d_{\text{in}}\), the number of trainable LoRA parameters is:
 
-\[
+$$
 N_{\text{LoRA}} = r(d_{\text{in}}+d_{\text{out}})
-\]
+$$
 
 This reduces the number of trainable parameters compared with updating the complete weight matrix.
 
@@ -76,38 +77,40 @@ The configuration uses:
 
 **Accuracy**
 
-\[
+$$
 \text{Accuracy} =
 \frac{TP+TN}{TP+TN+FP+FN}
-\]
+$$
 
 **Precision**
 
-\[
+$$
 \text{Precision} = \frac{TP}{TP+FP}
-\]
+$$
 
 **Recall**
 
-\[
+$$
 \text{Recall} = \frac{TP}{TP+FN}
-\]
+$$
 
 **F1-score**
 
-\[
+$$
 F_1 =
 2\cdot
 \frac{\text{Precision}\times\text{Recall}}
 {\text{Precision}+\text{Recall}}
-\]
+$$
 
 **Macro-F1**
 
-\[
+$$
 F_{1,\text{macro}} =
 \frac{F_{1,\text{positive}}+F_{1,\text{negative}}}{2}
-\]
+$$
+
+Here, TP, TN, FP, and FN represent true positives, true negatives, false positives, and false negatives, respectively.
 
 ### 3.4 Mean and Standard Deviation
 
@@ -115,24 +118,24 @@ Results are aggregated across three independent random seeds.
 
 The mean is calculated as:
 
-\[
+$$
 \bar{x} = \frac{1}{3}\sum_{i=1}^{3}x_i
-\]
+$$
 
 The sample standard deviation is:
 
-\[
+$$
 s =
 \sqrt{
 \frac{\sum_{i=1}^{3}(x_i-\bar{x})^2}{3-1}
 }
-\]
+$$
 
 Reported results use the format:
 
-\[
+$$
 \text{Mean}\pm\text{Sample Standard Deviation}
-\]
+$$
 
 ## 4. Fine-Tuning Configuration
 
@@ -387,7 +390,7 @@ The following plots summarize the comparison across the three methods. Bars repr
 
 ### Peak GPU Memory Comparison
 
-![GPU Memory Comparison](results/analysis/plots/gpu_memory_comparison.png)
+![Peak GPU Memory Comparison](results/analysis/plots/gpu_memory_comparison.png)
 
 ### Test Macro-F1 Comparison
 
